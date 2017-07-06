@@ -1,5 +1,5 @@
 # Groovy - Things to Remember !!
-##Basics
+## Basics
 #### Default data types
 Integer can be int, long, BigInteger based on size of number, decimal is by default BigDecimal
 ```groovy
@@ -16,7 +16,7 @@ class java.math.BigInteger
 class java.math.BigDecimal
 class java.lang.String
 ```
-####Groovy Truth
+#### Groovy Truth
 ```groovy
 if(1==1)  print "T" else print "F"
 if(1==0)  print "T" else print "F"
@@ -78,7 +78,7 @@ class java.math.BigDecimal
 0 0.2 0.4 0.6 0.8
 ```
 
-####Operator Overloading (+)
+#### Operator Overloading (+)
 ```groovy
 class Account {
     BigDecimal balance
@@ -101,7 +101,7 @@ Account Balance: 500.00
 Account Balance: 600.00
 ```
 
-####String Evaluation
+#### String Evaluation
 ```groovy
 name = 'Shikhar'
 println "Hi $name"
@@ -114,8 +114,8 @@ Hi $name
 1+1 = 2
 ```
 
-##Collections
-####Ranges
+## Collections
+#### Ranges
 ```groovy
 println 1..10
 println 1..<10
@@ -175,7 +175,7 @@ println Day.Mon..Day.Thu
 14. [1, 2, 3, 4, 5, 6, 7, 8, 9, 99]
 ```
 
-####Maps
+#### Maps
 ```groovy
 name = [first:"Shikhar", last: "Sharad"]
 println name.keySet().each { println "$it : ${name[it]}"}
@@ -185,8 +185,8 @@ first : Shikhar
 last : Sharad
 ```
 
-##Closures
-####Closure Parameters
+## Closures
+#### Closure Parameters
 ```groovy
 def foo = { println it }
 foo('Shikhar')
@@ -216,7 +216,7 @@ abcdef
 abcdef123456
 ```
 
-####Curry
+#### Curry
 ```groovy
 def log = { String type, Date createdOn, String msg -> 
     println "$createdOn [$type] - $msg"
@@ -237,7 +237,7 @@ Wed Nov 23 15:56:39 IST 2016 [DEBUG] - This is today's debug msg
 ```
 Also available methods `rcurry` and `ncurry`.
 
-####Scopes
+#### Scopes
 ```groovy
 class ScopeDemo {
 
@@ -267,7 +267,7 @@ ScopeDemo$_closure1
 ScopeDemo$_closure1
 ```
 
-####Delegates
+#### Delegates
 ```groovy
 def writer = {
     append 'Dan'
@@ -285,8 +285,8 @@ writer()
 ```
 `Groovy is awesome`
 
-##Control Structures
-####Switch Case
+## Control Structures
+#### Switch Case
 ```groovy
 def num = 32.3
 switch( num ) {
